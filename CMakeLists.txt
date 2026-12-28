@@ -22,8 +22,11 @@ add_executable(estudosC++ main.cpp
         config/config.cpp
         Entity/Father/Actor.cpp
         Entity/Father/Actor.h
-        Entity/Enum/FrameStage.cpp
+        Entity/Enum/FrameStage.h
         Entity/Player.cpp
         Entity/Player.h
+        Entity/Animation/Animation.cpp
+        Entity/Animation/Animation.h
+        Entity/Animation/AnimClip.h
 )
 target_link_libraries(estudosC++ PRIVATE raylib)
