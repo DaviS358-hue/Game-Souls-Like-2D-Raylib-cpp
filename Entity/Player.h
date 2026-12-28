@@ -12,11 +12,10 @@ class Player : public Actor{
 
 
     public:
-    Player(int life, int speed, int strength, int positionX, int positionY, FrameStage frame_stage, const Animation& stage);
+    Player(int life, int velocityX, int velocityY, int strength, int positionX, int positionY, FrameStage frame_stage, const Animation& stage);
     ~Player();
 
     void draw() override;
-    void update() override;
     void move() override;
     void atack() override;
     void takeDamage(int amount) override;

@@ -11,18 +11,25 @@
 
 class Animation {
 
-    int frameWidth;
-    int frameHeight;
+    float frameWidth;
+    float frameHeight;
+    float timer = 0.0f;
+    float currentFrame = 0.0f;
     std::array<AnimClip, static_cast<std::size_t>(FrameStage::Count)> clips{};
 
 public:
-    Animation(int width, int height);
+    Animation(float width, float height);
 
     void setClip(FrameStage stage, const AnimClip& clip) noexcept;
     const AnimClip& getClip(FrameStage stage) const noexcept;
 
-    int getWidth() const noexcept;
-    int getHeight() const noexcept;
+    float getWidth() const noexcept;
+    float getHeight() const noexcept;
+    float getTimer() const noexcept ;
+    float getCurrentFrame() const noexcept ;
+
+    void setTimer(float timer) noexcept;
+    void setCurrentFrame(float currentFrame) noexcept;
 };
 
 #endif //ESTUDOSC_ANIMATION_H
